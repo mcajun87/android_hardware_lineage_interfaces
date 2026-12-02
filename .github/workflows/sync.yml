@@ -1,4 +1,4 @@
-name: LineageOS_android_hardware_lineage_interfaces
+name: android_hardware_lineage_interfaces
 
 permissions:
   contents: write
